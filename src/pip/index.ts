@@ -1,0 +1,1 @@
+export { openSmartPiP } from "./openSmartPiP";
